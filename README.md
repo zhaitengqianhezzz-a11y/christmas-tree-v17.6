@@ -32,9 +32,11 @@ python -m http.server 8000
 | 配色 | `BULB_COLORS` 数组 |
 | 自转速度 | `frame()` 里的 `angle += dt * 0.24` |
 
-## 部署到 GitHub Pages
+## 部署
 
-仓库 Settings → Pages → Source 选 `Deploy from a branch`，Branch 选 `main` / `(root)`，保存后等一分钟，访问：
+仓库已接入 GitHub Actions 自动部署：推送到 `main` 分支会触发 `.github/workflows/deploy.yml`，直接把本目录作为静态产物发布，没有构建步骤。Settings → Pages 的 Source 已设为 `GitHub Actions`。
+
+站点地址：
 
 ```
 https://zhaitengqianhezzz-a11y.github.io/christmas-tree-v17.6/
